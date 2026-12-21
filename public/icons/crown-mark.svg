@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke="#C9A227" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Crowned Heritage crown mark">
+  <path d="M5 23L3.5 10.5L11 16L16 7.5L21 16L28.5 10.5L27 23H5Z" />
+  <path d="M5 26.5H27" />
+  <circle cx="3.5" cy="9" r="1.2" fill="#C9A227" />
+  <circle cx="16" cy="6" r="1.4" fill="#C9A227" />
+  <circle cx="28.5" cy="9" r="1.2" fill="#C9A227" />
+</svg>

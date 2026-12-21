@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 68" fill="none" role="img" aria-label="Crowned Heritage Children's Residential Care">
+  <defs>
+    <linearGradient id="logoGold" x1="4" y1="8" x2="58" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5C558" />
+      <stop offset="50%" stop-color="#C9A227" />
+      <stop offset="100%" stop-color="#9F7C15" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(2, 10)">
+    <path
+      d="M8 34L4 13L18.5 21.5L31 7.5L43.5 21.5L58 13L54 34H8Z"
+      fill="url(#logoGold)"
+    />
+    <circle cx="4" cy="11" r="2.5" fill="#E5C558" />
+    <circle cx="31" cy="5.5" r="2.9" fill="#E5C558" />
+    <circle cx="58" cy="11" r="2.5" fill="#E5C558" />
+    <rect x="8" y="37" width="46" height="4.2" rx="2.1" fill="url(#logoGold)" />
+  </g>
+  <text x="74" y="35" fill="#FFFFFF" font-family="Georgia, 'Playfair Display', serif" font-size="25" font-weight="700" letter-spacing="0.2">
+    Crowned Heritage
+  </text>
+  <text x="75" y="51" fill="#DFBC4A" font-family="'Lato', sans-serif" font-size="9.5" font-weight="700" letter-spacing="2.4">
+    CHILDREN&apos;S RESIDENTIAL CARE
+  </text>
+</svg>
