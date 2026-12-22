@@ -1,3 +1,4 @@
+import type { StaticImageData } from "next/image";
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode } from "react";
 
 import type { AppRoute } from "@/lib/routes";
@@ -55,7 +56,7 @@ export interface HeritageLinkButtonProps {
 export interface PageHeroProps {
   readonly title: string;
   readonly description: string;
-  readonly imageSrc?: string;
+  readonly imageSrc?: StaticImageData | string;
   readonly imageAlt?: string;
   readonly eyebrow?: string;
   readonly variant?: "lavender" | "purple";
@@ -81,7 +82,7 @@ export interface SectionHeadingProps {
 }
 
 export interface ParallaxImageFrameProps {
-  readonly src: string;
+  readonly src: StaticImageData | string;
   readonly alt: string;
   readonly aspectClassName?: string;
   readonly priority?: boolean;
@@ -98,7 +99,7 @@ export interface ValuesGridProps {
 export interface PromiseSectionProps {
   readonly promises: readonly PromiseItem[];
   readonly imageLabel: string;
-  readonly imageSrc?: string;
+  readonly imageSrc?: StaticImageData | string;
 }
 
 export interface ApproachBandProps {

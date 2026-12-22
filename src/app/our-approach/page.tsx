@@ -1,6 +1,8 @@
 import type { ReactElement } from "react";
 import type { Metadata } from "next";
 
+import heroApproach from "@/images/hero-approach.jpg";
+
 import { RevealSection } from "@/components/motion/RevealSection";
 import { ApproachPillarsList } from "@/components/sections/ApproachPillarsList";
 import { DayInHomeTimeline } from "@/components/sections/DayInHomeTimeline";
@@ -28,7 +30,7 @@ const OurApproachPage = (): ReactElement => {
       <PageHero
         title="Care that heals, routines that hold, ambition that lifts"
         description="Our model of care is trauma-informed and relationship-based. Here is how we will look after the young people who live with us."
-        imageSrc="/images/hero-approach.jpg"
+        imageSrc={heroApproach}
         imageAlt="Hands around mugs at a kitchen table"
         breadcrumbs={[{ label: "Home", href: ROUTES.HOME }, { label: "Our approach" }]}
       />

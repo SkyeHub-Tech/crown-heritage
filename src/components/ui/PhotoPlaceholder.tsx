@@ -1,11 +1,11 @@
 import type { ReactElement } from "react";
-import Image from "next/image";
+import Image, { type StaticImageData } from "next/image";
 
 interface PhotoPlaceholderProps {
   readonly label: string;
   readonly className?: string;
   readonly tone?: "light" | "mid";
-  readonly src?: string;
+  readonly src?: StaticImageData | string;
   readonly sizes?: string;
 }
 
