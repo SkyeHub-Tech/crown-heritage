@@ -1,7 +1,7 @@
 "use client";
 
 import type { ReactElement } from "react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AlertCircle, CheckCircle2 } from "lucide-react";
 import { useForm } from "react-hook-form";
@@ -30,18 +30,14 @@ type InterestFormData = z.infer<typeof interestSchema>;
 
 interface CareersInterestFormProps {
   readonly roles: readonly CareerRoleItem[];
-  readonly defaultRoleId?: string;
 }
 
 export const CareersInterestForm = ({
   roles,
-  defaultRoleId,
 }: CareersInterestFormProps): ReactElement => {
   const mutation = useSubmitEnquiry();
   const [submitted, setSubmitted] = useState(false);
-  const initialRole = roles.some((role) => role.id === defaultRoleId)
-    ? (defaultRoleId as string)
-    : roles[0].id;
+  const initialRole = roles[0].id;
 
   const emptyValues = {
     fullName: "",
@@ -56,11 +52,20 @@ export const CareersInterestForm = ({
     register,
     handleSubmit,
     reset,
+    setValue,
     formState: { errors },
   } = useForm<InterestFormData>({
     resolver: zodResolver(interestSchema),
     defaultValues: emptyValues,
   });
+
+  // Static export: read ?role= on the client instead of server searchParams.
+  useEffect(() => {
+    const roleParam = new URLSearchParams(window.location.search).get("role");
+    if (roleParam && roles.some((role) => role.id === roleParam)) {
+      setValue("roleId", roleParam);
+    }
+  }, [roles, setValue]);
 
   const onValidSubmit = async (data: InterestFormData): Promise<void> => {
     const roleTitle = roles.find((role) => role.id === data.roleId)?.title ?? data.roleId;

@@ -21,13 +21,7 @@ export const metadata: Metadata = {
     "Founding roles at Crowned Heritage: what you can expect from us, the roles we are building ahead of opening, and our safer recruitment commitment.",
 };
 
-interface CareersPageProps {
-  readonly searchParams: Promise<{ role?: string }>;
-}
-
-const CareersPage = async ({ searchParams }: CareersPageProps): Promise<ReactElement> => {
-  const { role } = await searchParams;
-
+const CareersPage = (): ReactElement => {
   return (
     <SectionErrorBoundary>
       <PageHero
@@ -74,7 +68,7 @@ const CareersPage = async ({ searchParams }: CareersPageProps): Promise<ReactEle
         </div>
       </section>
 
-      <CareersInterestForm roles={FOUNDING_ROLES} defaultRoleId={role} />
+      <CareersInterestForm roles={FOUNDING_ROLES} />
     </SectionErrorBoundary>
   );
 };

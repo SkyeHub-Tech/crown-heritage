@@ -6,9 +6,8 @@ import { RevealSection } from "@/components/motion/RevealSection";
 import { PageHero } from "@/components/sections/PageHero";
 import { SectionErrorBoundary } from "@/components/ui/SectionErrorBoundary";
 import { TransitionLink } from "@/components/ui/TransitionLink";
-import { CONTACT_PLACEHOLDERS, ENQUIRY_SUBJECT_OPTIONS } from "@/lib/constants";
+import { CONTACT_PLACEHOLDERS } from "@/lib/constants";
 import { ROUTES } from "@/lib/routes";
-import type { EnquirySubjectValue } from "@/types/enquiry";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -16,19 +15,7 @@ export const metadata: Metadata = {
     "Get in touch with Crowned Heritage. For general enquiries from commissioners, professional partners, job seekers and media. We are not yet accepting referrals or placements.",
 };
 
-interface ContactPageProps {
-  readonly searchParams: Promise<{ subject?: string }>;
-}
-
-const resolveDefaultSubject = (rawSubject?: string): EnquirySubjectValue => {
-  const matched = ENQUIRY_SUBJECT_OPTIONS.find((item) => item.value === rawSubject);
-  return matched ? matched.value : "local-authority";
-};
-
-const ContactPage = async ({ searchParams }: ContactPageProps): Promise<ReactElement> => {
-  const resolvedParams = await searchParams;
-  const defaultSubject = resolveDefaultSubject(resolvedParams.subject);
-
+const ContactPage = (): ReactElement => {
   return (
     <SectionErrorBoundary>
       <PageHero
@@ -94,7 +81,7 @@ const ContactPage = async ({ searchParams }: ContactPageProps): Promise<ReactEle
           </RevealSection>
 
           <RevealSection direction="right">
-            <ContactEnquiryForm defaultSubject={defaultSubject} />
+            <ContactEnquiryForm />
           </RevealSection>
         </div>
       </section>

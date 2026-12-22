@@ -1,6 +1,7 @@
 "use client";
 
 import type { ReactElement } from "react";
+import { useEffect } from "react";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AlertCircle, CheckCircle2 } from "lucide-react";
 import { useForm, useWatch } from "react-hook-form";
@@ -35,12 +36,20 @@ export const ContactEnquiryForm = ({
     register,
     handleSubmit,
     reset,
+    setValue,
     control,
     formState: { errors },
   } = useForm<EnquiryFormData>({
     resolver: zodResolver(enquiryFormSchema),
     defaultValues: emptyValues,
   });
+
+  // Static export: read ?subject= on the client instead of server searchParams.
+  useEffect(() => {
+    const raw = new URLSearchParams(window.location.search).get("subject");
+    const match = ENQUIRY_SUBJECT_OPTIONS.find((item) => item.value === raw);
+    if (match) setValue("subject", match.value);
+  }, [setValue]);
 
   const selectedSubject = useWatch({ control, name: "subject" });
 
