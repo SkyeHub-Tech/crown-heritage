@@ -1,6 +1,9 @@
 import type { ReactElement } from "react";
 import type { Metadata } from "next";
 
+import heroHome from "@/images/hero-home.jpg";
+import homeJoinSofa from "@/images/home-join-sofa.jpg";
+
 import { ApproachBand } from "@/components/sections/ApproachBand";
 import { AudienceLinkCards } from "@/components/sections/AudienceLinkCards";
 import { CtaBanner } from "@/components/sections/CtaBanner";
@@ -34,7 +37,7 @@ const HomePage = (): ReactElement => {
         eyebrow="Children's residential care · [Town, County]"
         title="Every child deserves to be treated like royalty."
         description="A small, family-style children's home where young people are safe, valued and helped to grow into who they are meant to be."
-        imageSrc="/images/hero-home.jpg"
+        imageSrc={heroHome}
         imageAlt="Warm sunlit table where a carer supports a young person, seen from behind"
         primaryCta={{ label: "Get in touch", href: ROUTES.CONTACT }}
         secondaryCta={{ label: "Read our approach", href: ROUTES.OUR_APPROACH }}
@@ -49,7 +52,7 @@ const HomePage = (): ReactElement => {
 
       <PromiseSection
         promises={PROMISES}
-        imageSrc="/images/home-join-sofa.jpg"
+        imageSrc={homeJoinSofa}
         imageLabel="A warm, welcoming lounge with sofa, cushions and natural daylight"
       />
 
