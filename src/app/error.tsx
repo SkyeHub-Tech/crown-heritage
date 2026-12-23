@@ -24,7 +24,7 @@ const GlobalErrorPage = ({
       <p className="text-xs font-bold uppercase tracking-[0.22em] text-gold-dark">
         Unexpected Error
       </p>
-      <h1 className="mt-3 font-serif text-3xl font-bold text-royal sm:text-4xl">
+      <h1 className="mt-3 font-serif text-3xl font-medium text-royal sm:text-4xl">
         Something went wrong while loading this page
       </h1>
       <p className="mt-3 text-base leading-relaxed text-charcoal-muted">

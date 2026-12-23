@@ -20,7 +20,7 @@ export const CrownedHeritageLogo = ({
         className={`shrink-0 text-gold ${compact ? "h-7 w-7" : "h-8 w-8"}`}
       />
       <span
-        className={`font-serif font-semibold leading-none tracking-[0.01em] ${
+        className={`font-serif font-medium leading-none tracking-[0.01em] ${
           compact ? "text-[22px]" : "text-[26px]"
         } ${titleColor}`}
       >

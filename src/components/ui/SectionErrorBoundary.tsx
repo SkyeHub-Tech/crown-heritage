@@ -35,7 +35,7 @@ export class SectionErrorBoundary extends Component<
           role="alert"
           className="mx-auto my-8 max-w-2xl rounded-2xl border border-lavender-border bg-ivory p-6 text-center shadow-card"
         >
-          <p className="font-serif text-lg font-bold text-royal">
+          <p className="font-serif text-lg font-medium text-royal">
             {this.props.fallbackTitle ?? "This section could not be displayed right now."}
           </p>
           <p className="mt-2 text-sm text-charcoal-muted">

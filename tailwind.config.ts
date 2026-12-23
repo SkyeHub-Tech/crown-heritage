@@ -44,8 +44,8 @@ const config: Config = {
         danger: "#B3261E",
       },
       fontFamily: {
-        serif: ["'Cormorant Garamond Variable'", "'Cormorant Garamond'", "Georgia", "serif"],
-        sans: ["'Source Sans 3 Variable'", "'Source Sans 3'", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+        serif: ["Lora", "Georgia", "serif"],
+        sans: ["'Nunito Sans'", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
       },
       boxShadow: {
         card: "none",

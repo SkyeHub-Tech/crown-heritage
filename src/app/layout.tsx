@@ -1,7 +1,10 @@
 import type { ReactElement, ReactNode } from "react";
 import type { Metadata } from "next";
-import "@fontsource-variable/cormorant-garamond";
-import "@fontsource-variable/source-sans-3";
+import "@fontsource/lora/500.css";
+import "@fontsource/lora/500-italic.css";
+import "@fontsource/nunito-sans/400.css";
+import "@fontsource/nunito-sans/600.css";
+import "@fontsource/nunito-sans/700.css";
 
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";

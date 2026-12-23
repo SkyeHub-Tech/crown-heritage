@@ -1,11 +1,16 @@
 import type { ReactElement } from "react";
 import type { Metadata } from "next";
 
+import approachAgeNeeds from "@/images/approach-age-needs.jpg";
+import approachEducation from "@/images/approach-education.jpg";
+import approachFamily from "@/images/approach-family.jpg";
+import approachWellbeing from "@/images/approach-wellbeing.jpg";
 import heroApproach from "@/images/hero-approach.jpg";
 
 import { RevealSection } from "@/components/motion/RevealSection";
 import { ApproachPillarsList } from "@/components/sections/ApproachPillarsList";
 import { DayInHomeTimeline } from "@/components/sections/DayInHomeTimeline";
+import { PhotoPlaceholder } from "@/components/ui/PhotoPlaceholder";
 import { PageHero } from "@/components/sections/PageHero";
 import { HeritageLinkButton } from "@/components/ui/HeritageLinkButton";
 import { SectionErrorBoundary } from "@/components/ui/SectionErrorBoundary";
@@ -56,7 +61,7 @@ const OurApproachPage = (): ReactElement => {
               <li key={item.id}>
                 <RevealSection delay={index * 0.06} className="h-full">
                   <article className="h-full rounded-card border border-lavender-border bg-white p-6">
-                    <span aria-hidden="true" className="block font-serif text-[52px] font-semibold leading-[52px] text-gold-text">
+                    <span aria-hidden="true" className="block font-serif text-[52px] font-medium leading-[52px] text-gold-text">
                       {item.letter}
                     </span>
                     <h3 className="mt-3 font-sans text-[16px] font-bold leading-6 text-plum">
@@ -73,7 +78,14 @@ const OurApproachPage = (): ReactElement => {
 
       <DayInHomeTimeline steps={DAILY_ROUTINE_STEPS} />
 
-      <ApproachPillarsList pillars={APPROACH_PILLARS} />
+      <ApproachPillarsList
+        pillars={APPROACH_PILLARS}
+        images={{
+          education: approachEducation,
+          health: approachWellbeing,
+          identity: approachFamily,
+        }}
+      />
 
       {/* Home at a glance */}
       <section className="bg-ivory py-16 lg:py-24">
@@ -81,6 +93,12 @@ const OurApproachPage = (): ReactElement => {
           <RevealSection className="rounded-band border border-gold bg-white p-7 sm:p-10">
             <p className="t-eyebrow">Who we plan to support</p>
             <h2 className="t-h2 mt-3">Our home at a glance</h2>
+            <PhotoPlaceholder
+              label="A home shaped around each young person's age and needs"
+              src={approachAgeNeeds}
+              className="mt-6 h-[200px] rounded-card sm:h-[260px]"
+              sizes="(min-width: 1024px) 1000px, 100vw"
+            />
             <dl className="mt-8 grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4">
               {HOME_AT_A_GLANCE.map((item) => (
                 <div key={item.label}>

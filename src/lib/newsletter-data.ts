@@ -1,3 +1,9 @@
+import ourRegistrationJourneyImage from "@/images/newsletters/our-registration-journey.svg";
+import designingBedroomsImage from "@/images/newsletters/designing-bedrooms.svg";
+import buildingOurFoundingTeamImage from "@/images/newsletters/building-our-founding-team.svg";
+import whyWeChosePaceImage from "@/images/newsletters/why-we-chose-pace.svg";
+import linksWithLocalSchoolsClubsServicesImage from "@/images/newsletters/links-with-local-schools-clubs-services.svg";
+import trainingBeforeDayOneImage from "@/images/newsletters/training-before-day-one.svg";
 import type { NewsletterCategory, NewsletterPost } from "@/types/content";
 
 export const NEWSLETTER_CATEGORIES: readonly NewsletterCategory[] = [
@@ -19,7 +25,8 @@ export const NEWSLETTER_POSTS: readonly NewsletterPost[] = [
     title: "Our registration journey: where we are and what comes next",
     excerpt:
       "An honest look at the steps to registration with Ofsted, what we have done so far and what still lies ahead.",
-    photoLabel: "Photo: paperwork and a cup of tea on a desk",
+    photoLabel: "Illustration: paperwork and a cup of tea on a desk",
+    image: ourRegistrationJourneyImage,
     author: "[author name or team]",
     caption: "Image caption goes here. Illustrative image.",
     body: [
@@ -68,7 +75,8 @@ export const NEWSLETTER_POSTS: readonly NewsletterPost[] = [
     title: "Designing bedrooms young people will want to come home to",
     excerpt:
       "Soft colours, good storage and space to make it their own. How we are planning every room around the young person.",
-    photoLabel: "Photo: a bright, empty bedroom",
+    photoLabel: "Illustration: a bright, empty bedroom",
+    image: designingBedroomsImage,
     author: "[author name or team]",
     caption: "Image caption goes here. Illustrative image.",
     body: [
@@ -96,7 +104,8 @@ export const NEWSLETTER_POSTS: readonly NewsletterPost[] = [
     title: "We are building our founding team",
     excerpt:
       "From Registered Manager to residential support workers, here is who we are looking for and why it is a special time to join.",
-    photoLabel: "Photo: team around a table, faces not shown",
+    photoLabel: "Illustration: team around a table, faces not shown",
+    image: buildingOurFoundingTeamImage,
     author: "[author name or team]",
     caption: "Image caption goes here. Illustrative image.",
     body: [
@@ -129,7 +138,8 @@ export const NEWSLETTER_POSTS: readonly NewsletterPost[] = [
     title: "Why we chose PACE as the heart of our care",
     excerpt:
       "Playfulness, acceptance, curiosity and empathy. What these four words will mean in everyday life at Crowned Heritage.",
-    photoLabel: "Photo: two mugs on a kitchen table",
+    photoLabel: "Illustration: two mugs on a kitchen table",
+    image: whyWeChosePaceImage,
     author: "[author name or team]",
     caption: "Image caption goes here. Illustrative image.",
     body: [
@@ -157,7 +167,8 @@ export const NEWSLETTER_POSTS: readonly NewsletterPost[] = [
     title: "Building links with local schools, clubs and services",
     excerpt:
       "Good care reaches beyond the front door. Meet some of the local partners we are getting to know.",
-    photoLabel: "Photo: a local park or sports field",
+    photoLabel: "Illustration: a local park or sports field",
+    image: linksWithLocalSchoolsClubsServicesImage,
     author: "[author name or team]",
     caption: "Image caption goes here. Illustrative image.",
     body: [
@@ -180,7 +191,8 @@ export const NEWSLETTER_POSTS: readonly NewsletterPost[] = [
     title: "Training before day one: how we will prepare our staff",
     excerpt:
       "Safeguarding, therapeutic care and first aid. The training every member of our team will complete before they start.",
-    photoLabel: "Photo: training notes and a laptop",
+    photoLabel: "Illustration: training notes and a laptop",
+    image: trainingBeforeDayOneImage,
     author: "[author name or team]",
     caption: "Image caption goes here. Illustrative image.",
     body: [

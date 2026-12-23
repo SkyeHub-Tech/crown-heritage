@@ -9,7 +9,7 @@ const NotFoundPage = (): ReactElement => {
       <p className="text-xs font-bold uppercase tracking-[0.22em] text-gold-dark">
         Page Not Found
       </p>
-      <h1 className="mt-3 font-serif text-3xl font-bold text-royal sm:text-4xl">
+      <h1 className="mt-3 font-serif text-3xl font-medium text-royal sm:text-4xl">
         We could not find the page you were looking for
       </h1>
       <p className="mt-3 text-base leading-relaxed text-charcoal-muted">

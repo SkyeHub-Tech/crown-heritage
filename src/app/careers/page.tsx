@@ -2,10 +2,14 @@ import type { ReactElement } from "react";
 import type { Metadata } from "next";
 import { Check } from "lucide-react";
 
+import careersTeam from "@/images/careers-team.jpg";
+import heroCareers from "@/images/hero-careers.jpg";
+
 import { CareersInterestForm } from "@/components/contact/CareersInterestForm";
 import { RevealSection } from "@/components/motion/RevealSection";
 import { CareerBenefitsList } from "@/components/sections/CareerBenefitsList";
 import { CareerRolesSection } from "@/components/sections/CareerRolesSection";
+import { PhotoPlaceholder } from "@/components/ui/PhotoPlaceholder";
 import { PageHero } from "@/components/sections/PageHero";
 import { SectionErrorBoundary } from "@/components/ui/SectionErrorBoundary";
 import { ROUTES } from "@/lib/routes";
@@ -26,6 +30,7 @@ const CareersPage = (): ReactElement => {
     <SectionErrorBoundary>
       <PageHero
         variant="purple"
+        imageSrc={heroCareers}
         title="Help us build a home that changes lives"
         description="We are bringing together a small founding team of warm, skilled people. If you believe every child deserves to be treated like royalty, we would love to hear from you."
         breadcrumbs={[{ label: "Home", href: ROUTES.HOME }, { label: "Careers" }]}
@@ -38,6 +43,12 @@ const CareersPage = (): ReactElement => {
             <p className="t-eyebrow">Why join us</p>
             <h2 className="t-h2 mt-3">What you can expect from us</h2>
           </RevealSection>
+          <PhotoPlaceholder
+            label="The founding team at work together"
+            src={careersTeam}
+            className="mt-8 h-[220px] rounded-card sm:h-[300px] lg:h-[360px]"
+            sizes="(min-width: 1024px) 1100px, 100vw"
+          />
           <CareerBenefitsList benefits={CAREER_BENEFITS} />
         </div>
       </section>

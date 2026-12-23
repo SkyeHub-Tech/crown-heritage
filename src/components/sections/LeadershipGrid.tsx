@@ -14,7 +14,7 @@ export const LeadershipGrid = ({ profiles }: LeadershipGridProps): ReactElement 
               label={profile.photoLabel}
               className="aspect-[1/0.95] rounded-card"
             />
-            <h3 className="mt-5 font-serif text-[26px] font-semibold leading-8 text-plum">
+            <h3 className="mt-5 font-serif text-[26px] font-medium leading-8 text-plum">
               {profile.name}
             </h3>
             <p className="t-eyebrow mt-2.5 !text-[12px]">{profile.role}</p>

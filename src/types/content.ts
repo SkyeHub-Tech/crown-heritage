@@ -1,3 +1,5 @@
+import type { StaticImageData } from "next/image";
+
 import type { AppRoute } from "@/lib/routes";
 
 export type HeritageIconName =
@@ -136,6 +138,7 @@ export interface NewsletterPost {
   readonly title: string;
   readonly excerpt: string;
   readonly photoLabel: string;
+  readonly image: StaticImageData;
   readonly author: string;
   readonly caption: string;
   readonly body: readonly NewsletterBlock[];
