@@ -37,7 +37,6 @@ const OurApproachPage = (): ReactElement => {
         description="Our model of care is trauma-informed and relationship-based. Here is how we will look after the young people who live with us."
         imageSrc={heroApproach}
         imageAlt="Hands around mugs at a kitchen table"
-        breadcrumbs={[{ label: "Home", href: ROUTES.HOME }, { label: "Our approach" }]}
       />
 
       {/* Model of care */}

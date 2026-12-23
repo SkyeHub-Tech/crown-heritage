@@ -1,7 +1,6 @@
 import type { ReactElement } from "react";
 import Image from "next/image";
 
-import { BreadcrumbBar } from "@/components/ui/BreadcrumbBar";
 import { CrownWatermark } from "@/components/ui/CrownWatermark";
 import { HeritageLinkButton } from "@/components/ui/HeritageLinkButton";
 import { PhotoPlaceholder } from "@/components/ui/PhotoPlaceholder";
@@ -65,7 +64,6 @@ export const PageHero = (props: PageHeroProps): ReactElement => {
     description,
     imageSrc,
     imageAlt,
-    breadcrumbs,
     primaryCta,
     variant = "lavender",
     isHomeHero = false,
@@ -90,10 +88,7 @@ export const PageHero = (props: PageHeroProps): ReactElement => {
           />
         )}
         <div className="container-ch relative py-14 sm:py-16 lg:py-20">
-          {breadcrumbs ? (
-            <BreadcrumbBar items={breadcrumbs} className="[&_*]:!text-white" />
-          ) : null}
-          <h1 className={`${innerTitle} mt-5 max-w-[640px] !text-white`}>{title}</h1>
+          <h1 className={`${innerTitle} max-w-[640px] !text-white`}>{title}</h1>
           <p className="t-lead mt-6 max-w-[560px] text-white">{description}</p>
           {primaryCta ? (
             <div className="mt-8">
@@ -116,8 +111,7 @@ export const PageHero = (props: PageHeroProps): ReactElement => {
           }`}
         >
           <div className={imageAlt ? "" : "py-4 lg:py-10"}>
-            {breadcrumbs ? <BreadcrumbBar items={breadcrumbs} /> : null}
-            <h1 className={`${innerTitle} mt-5 max-w-[640px]`}>{title}</h1>
+            <h1 className={`${innerTitle} max-w-[640px]`}>{title}</h1>
             <p className="t-lead mt-6 max-w-[560px] text-charcoal">{description}</p>
           </div>
           {imageAlt ? (

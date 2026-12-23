@@ -3,11 +3,9 @@
 import type { ReactElement } from "react";
 
 import { RevealSection } from "@/components/motion/RevealSection";
-import { BreadcrumbBar } from "@/components/ui/BreadcrumbBar";
 import { HeritageIcon } from "@/components/ui/HeritageIcon";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 import { BRAND, LEGAL_NAV_ITEMS } from "@/lib/constants";
-import { ROUTES } from "@/lib/routes";
 import type { LegalPageTemplateProps } from "@/types/components";
 
 export const LegalPageTemplate = ({
@@ -35,13 +33,6 @@ export const LegalPageTemplate = ({
           </p>
         </div>
       </section>
-
-      <BreadcrumbBar
-        items={[
-          { label: "Home", href: ROUTES.HOME },
-          { label: documentData.title },
-        ]}
-      />
 
       <div className="mx-auto max-w-container px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">

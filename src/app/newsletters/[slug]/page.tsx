@@ -4,7 +4,6 @@ import { notFound } from "next/navigation";
 
 import { NewsletterCard } from "@/components/sections/NewsletterCard";
 import { ShareButtons } from "@/components/sections/ShareButtons";
-import { BreadcrumbBar } from "@/components/ui/BreadcrumbBar";
 import { HeritageIcon } from "@/components/ui/HeritageIcon";
 import { PhotoPlaceholder } from "@/components/ui/PhotoPlaceholder";
 import { SectionErrorBoundary } from "@/components/ui/SectionErrorBoundary";
@@ -40,14 +39,7 @@ const NewsletterArticlePage = async ({ params }: NewsletterPageProps): Promise<R
       <article>
         <header className="bg-lavender">
           <div className="mx-auto w-full max-w-[880px] px-5 py-12 sm:px-8 lg:py-[52px]">
-            <BreadcrumbBar
-              items={[
-                { label: "Home", href: ROUTES.HOME },
-                { label: "Newsletters", href: ROUTES.NEWSLETTERS },
-                { label: post.category },
-              ]}
-            />
-            <p className="mt-5 flex flex-wrap items-center gap-3">
+            <p className="flex flex-wrap items-center gap-3">
               <span className="rounded-full bg-white px-3 py-1 text-[12px] font-bold leading-4 text-plum">
                 {post.category}
               </span>

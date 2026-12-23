@@ -17,7 +17,6 @@ import type {
   ValueItem,
 } from "@/types/content";
 import type { EnquirySubjectValue } from "@/types/enquiry";
-import type { BreadcrumbItem } from "@/types/navigation";
 
 export interface CrownedHeritageLogoProps {
   readonly variant?: "light" | "dark";
@@ -60,7 +59,6 @@ export interface PageHeroProps {
   readonly imageAlt?: string;
   readonly eyebrow?: string;
   readonly variant?: "lavender" | "purple";
-  readonly breadcrumbs?: readonly BreadcrumbItem[];
   readonly primaryCta?: {
     readonly label: string;
     readonly href: AppRoute | string;
@@ -149,11 +147,6 @@ export interface CtaBannerProps {
   readonly ctaLabel: string;
   readonly ctaHref: AppRoute | string;
   readonly variant?: "band" | "card";
-}
-
-export interface BreadcrumbBarProps {
-  readonly items: readonly BreadcrumbItem[];
-  readonly className?: string;
 }
 
 export interface RevealSectionProps {
