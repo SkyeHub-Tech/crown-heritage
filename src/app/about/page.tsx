@@ -34,7 +34,6 @@ const AboutPage = (): ReactElement => {
         description="Crowned Heritage is a new, independent provider of children's residential care in [Town or County], founded to give young people the stability, respect and ambition every child deserves."
         imageSrc={heroAbout}
         imageAlt="Crowned Heritage: a warm, welcoming home for young people"
-        breadcrumbs={[{ label: "Home", href: ROUTES.HOME }, { label: "About" }]}
       />
 
       {/* Why we exist */}

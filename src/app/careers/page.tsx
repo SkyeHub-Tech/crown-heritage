@@ -12,7 +12,6 @@ import { CareerRolesSection } from "@/components/sections/CareerRolesSection";
 import { PhotoPlaceholder } from "@/components/ui/PhotoPlaceholder";
 import { PageHero } from "@/components/sections/PageHero";
 import { SectionErrorBoundary } from "@/components/ui/SectionErrorBoundary";
-import { ROUTES } from "@/lib/routes";
 import {
   CAREER_BENEFITS,
   FOUNDING_ROLES,
@@ -33,7 +32,6 @@ const CareersPage = (): ReactElement => {
         imageSrc={heroCareers}
         title="Help us build a home that changes lives"
         description="We are bringing together a small founding team of warm, skilled people. If you believe every child deserves to be treated like royalty, we would love to hear from you."
-        breadcrumbs={[{ label: "Home", href: ROUTES.HOME }, { label: "Careers" }]}
         primaryCta={{ label: "Register your interest", href: "#register-interest" }}
       />
 

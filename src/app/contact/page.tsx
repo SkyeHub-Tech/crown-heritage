@@ -21,7 +21,6 @@ const ContactPage = (): ReactElement => {
       <PageHero
         title="Get in touch"
         description="Whether you are a commissioner, a professional partner or thinking of joining our team, we would be glad to talk."
-        breadcrumbs={[{ label: "Home", href: ROUTES.HOME }, { label: "Contact" }]}
       />
 
       <section className="bg-ivory py-12 lg:py-[60px]">

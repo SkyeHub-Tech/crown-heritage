@@ -25,7 +25,6 @@ const NewslettersPage = (): ReactElement => {
       <PageHero
         title="Newsletters"
         description="Updates on our registration, our home, our team and the community we are becoming part of."
-        breadcrumbs={[{ label: "Home", href: ROUTES.HOME }, { label: "Newsletters" }]}
       />
 
       <section className="bg-ivory py-12 lg:py-[48px]">
