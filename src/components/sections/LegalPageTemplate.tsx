@@ -22,7 +22,7 @@ export const LegalPageTemplate = ({
             <span>{documentData.statusLabel}</span>
           </div>
 
-          <h1 className="mt-4 font-serif text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-[2.6rem]">
+          <h1 className="mt-4 font-serif text-3xl font-medium tracking-tight text-white sm:text-4xl lg:text-[2.6rem]">
             {documentData.title}
           </h1>
 
@@ -30,7 +30,7 @@ export const LegalPageTemplate = ({
             {documentData.subtitle}
           </p>
 
-          <p className="mt-4 text-xs font-medium text-gold-pale/90">
+          <p className="mt-4 text-xs font-semibold text-gold-pale/90">
             Document status: {documentData.lastReviewedLabel}
           </p>
         </div>
@@ -53,7 +53,7 @@ export const LegalPageTemplate = ({
                   className="mt-0.5 h-6 w-6 shrink-0 text-royal"
                 />
                 <div>
-                  <h2 className="font-serif text-base font-bold text-royal sm:text-lg">
+                  <h2 className="font-serif text-base font-medium text-royal sm:text-lg">
                     Pre-Registration Draft Notice
                   </h2>
                   <p className="mt-1 text-sm leading-relaxed text-charcoal-muted">
@@ -70,7 +70,7 @@ export const LegalPageTemplate = ({
                   delay={idx * 0.05}
                   className="rounded-2xl border border-lavender-border/85 bg-white p-6 shadow-card sm:p-8"
                 >
-                  <h2 className="font-serif text-xl font-bold text-royal sm:text-2xl">
+                  <h2 className="font-serif text-xl font-medium text-royal sm:text-2xl">
                     {section.heading}
                   </h2>
 
@@ -104,7 +104,7 @@ export const LegalPageTemplate = ({
           <aside className="lg:col-span-4">
             <div className="sticky top-28 space-y-6">
               <div className="rounded-2xl border border-lavender-border bg-white p-6 shadow-card">
-                <h2 className="font-serif text-lg font-bold text-royal">
+                <h2 className="font-serif text-lg font-medium text-royal">
                   Legal &amp; Policy Summaries
                 </h2>
                 <ul className="mt-4 divide-y divide-lavender-border/70">
@@ -133,7 +133,7 @@ export const LegalPageTemplate = ({
               </div>
 
               <div className="rounded-2xl border border-lavender-border bg-lavender-soft p-6">
-                <p className="font-serif text-base font-bold text-royal">
+                <p className="font-serif text-base font-medium text-royal">
                   Regulatory Status
                 </p>
                 <p className="mt-2 text-xs leading-relaxed text-charcoal-muted">

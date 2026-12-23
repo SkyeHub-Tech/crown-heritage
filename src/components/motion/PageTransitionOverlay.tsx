@@ -52,7 +52,7 @@ export const PageTransitionOverlay = (): ReactElement | null => {
               className="mb-3 drop-shadow-[0_4px_16px_rgba(201,162,39,0.45)]"
               priority
             />
-            <p className="font-serif text-2xl font-bold tracking-tight text-white sm:text-3xl">
+            <p className="font-serif text-2xl font-medium tracking-tight text-white sm:text-3xl">
               {BRAND.NAME}
             </p>
             <p className="mt-1.5 text-xs font-bold uppercase tracking-[0.24em] text-gold-light">

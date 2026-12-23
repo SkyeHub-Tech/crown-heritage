@@ -69,7 +69,7 @@ const ContactPage = (): ReactElement => {
               aria-labelledby="worried-heading"
               className="rounded-card border border-gold bg-white p-6"
             >
-              <h2 id="worried-heading" className="font-serif text-[24px] font-semibold leading-7">
+              <h2 id="worried-heading" className="font-serif text-[24px] font-medium leading-7">
                 Worried about a child?
               </h2>
               <p className="mt-3 text-[14px] leading-6 text-charcoal">
@@ -89,7 +89,7 @@ const ContactPage = (): ReactElement => {
       <section className="border-t border-lavender-border bg-white py-10 lg:py-12">
         <div className="container-ch grid gap-8 md:grid-cols-3">
           <div>
-            <h2 className="font-serif text-[22px] font-semibold leading-7">Complaints and compliments</h2>
+            <h2 className="font-serif text-[22px] font-medium leading-7">Complaints and compliments</h2>
             <p className="mt-2 text-[14px] leading-6 text-charcoal">
               We welcome feedback. Read our{" "}
               <TransitionLink href={ROUTES.COMPLAINTS} className="text-royal underline underline-offset-2">
@@ -99,13 +99,13 @@ const ContactPage = (): ReactElement => {
             </p>
           </div>
           <div>
-            <h2 className="font-serif text-[22px] font-semibold leading-7">Media enquiries</h2>
+            <h2 className="font-serif text-[22px] font-medium leading-7">Media enquiries</h2>
             <p className="mt-2 text-[14px] leading-6 text-charcoal">
               Email {CONTACT_PLACEHOLDERS.PRESS_EMAIL}. We never share information about young people.
             </p>
           </div>
           <div>
-            <h2 className="font-serif text-[22px] font-semibold leading-7">Ofsted</h2>
+            <h2 className="font-serif text-[22px] font-medium leading-7">Ofsted</h2>
             <p className="mt-2 text-[14px] leading-6 text-charcoal">
               Our registration is in progress. Once registered, our URN and reports will be linked here.
             </p>

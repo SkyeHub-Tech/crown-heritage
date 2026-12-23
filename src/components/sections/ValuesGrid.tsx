@@ -25,7 +25,7 @@ export const ValuesGrid = ({
                   <span className="flex h-12 w-12 items-center justify-center rounded-full bg-lavender text-royal">
                     <HeritageIcon name={value.icon} className="h-6 w-6" />
                   </span>
-                  <h3 className="mt-6 font-serif text-[28px] font-semibold leading-8 text-plum">
+                  <h3 className="mt-6 font-serif text-[28px] font-medium leading-8 text-plum">
                     {value.title}
                   </h3>
                   <p className="mt-3 text-[15px] leading-6 text-charcoal">

@@ -94,7 +94,7 @@ export const CareersInterestForm = ({
       <div className="container-ch">
         <div className="grid gap-8 rounded-band border border-lavender-border bg-white p-6 sm:p-9 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.9fr)] lg:gap-14 lg:p-10">
           <div>
-            <h2 className="font-serif text-[36px] font-semibold leading-[40px]">
+            <h2 className="font-serif text-[36px] font-medium leading-[40px]">
               Register your interest
             </h2>
             <p className="mt-3 text-[15px] leading-6 text-charcoal">

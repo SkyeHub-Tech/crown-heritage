@@ -90,7 +90,7 @@ export const MobileMenuDrawer = (): ReactElement => {
                       <TransitionLink
                         href={item.href}
                         aria-current={isActive ? "page" : undefined}
-                        className={`group flex items-center justify-between py-4 font-serif text-[22px] font-semibold transition-colors ${
+                        className={`group flex items-center justify-between py-4 font-serif text-[22px] font-medium transition-colors ${
                           isActive
                             ? "text-royal"
                             : "text-charcoal hover:text-royal"

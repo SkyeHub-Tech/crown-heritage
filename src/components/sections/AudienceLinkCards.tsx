@@ -25,7 +25,7 @@ export const AudienceLinkCards = ({ links }: AudienceLinkCardsProps): ReactEleme
                   className="group flex h-full flex-col rounded-card border border-lavender-border bg-white p-7 transition-colors hover:border-gold"
                 >
                   <span className="t-eyebrow">{link.eyebrow}</span>
-                  <span className="mt-3 font-serif text-[28px] font-semibold leading-8 text-plum">
+                  <span className="mt-3 font-serif text-[28px] font-medium leading-8 text-plum">
                     {link.title}
                   </span>
                   <span className="mt-3 text-[15px] leading-6 text-charcoal">

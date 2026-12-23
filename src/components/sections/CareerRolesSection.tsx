@@ -23,7 +23,7 @@ export const CareerRolesSection = ({ roles }: CareerRolesSectionProps): ReactEle
               className="grid gap-4 border-t border-lavender-border py-6 md:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)_auto] md:items-center md:gap-8"
             >
               <div>
-                <h3 className="font-serif text-[28px] font-semibold leading-8">{role.title}</h3>
+                <h3 className="font-serif text-[28px] font-medium leading-8">{role.title}</h3>
                 <p className="mt-1.5 text-[14px] leading-5 text-charcoal">{role.summary}</p>
               </div>
               <p className="text-[13px] leading-5 text-royal">{role.requirements}</p>

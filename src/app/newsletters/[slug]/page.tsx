@@ -55,7 +55,7 @@ const NewsletterArticlePage = async ({ params }: NewsletterPageProps): Promise<R
                 {post.date} · {post.readTime}
               </span>
             </p>
-            <h1 className="mt-4 font-serif text-[40px] font-semibold leading-[44px] sm:text-[50px] sm:leading-[54px] lg:text-[56px] lg:leading-[60px]">
+            <h1 className="mt-4 font-serif text-[40px] font-medium leading-[44px] sm:text-[50px] sm:leading-[54px] lg:text-[56px] lg:leading-[60px]">
               {post.title}
             </h1>
             <p className="t-lead mt-5 max-w-[680px] text-charcoal">{post.excerpt}</p>
@@ -73,7 +73,8 @@ const NewsletterArticlePage = async ({ params }: NewsletterPageProps): Promise<R
 
         <div className="mx-auto w-full max-w-[1000px] px-5 pt-8 sm:px-8 lg:pt-10">
           <PhotoPlaceholder
-            label={post.photoLabel.replace(/^Photo:/, "Story photo:")}
+            label={post.photoLabel.replace(/^Illustration:/, "Story illustration:")}
+            src={post.image}
             tone="mid"
             className="h-[240px] rounded-band sm:h-[340px] lg:h-[400px]"
           />
@@ -85,7 +86,7 @@ const NewsletterArticlePage = async ({ params }: NewsletterPageProps): Promise<R
             switch (block.type) {
               case "h2":
                 return (
-                  <h2 key={index} className="mt-10 font-serif text-[32px] font-semibold leading-[38px]">
+                  <h2 key={index} className="mt-10 font-serif text-[32px] font-medium leading-[38px]">
                     {block.text}
                   </h2>
                 );
@@ -141,7 +142,7 @@ const NewsletterArticlePage = async ({ params }: NewsletterPageProps): Promise<R
       <section className="border-t border-lavender-border bg-white py-14 lg:py-[72px]">
         <div className="container-ch">
           <div className="flex items-end justify-between gap-6">
-            <h2 className="font-serif text-[34px] font-semibold leading-[40px] lg:text-[38px]">More newsletters</h2>
+            <h2 className="font-serif text-[34px] font-medium leading-[40px] lg:text-[38px]">More newsletters</h2>
             <TransitionLink href={ROUTES.NEWSLETTERS} className="hidden text-[14px] font-bold text-royal underline underline-offset-2 sm:inline">
               View all newsletters →
             </TransitionLink>

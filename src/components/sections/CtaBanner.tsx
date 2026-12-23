@@ -27,7 +27,7 @@ export const CtaBanner = ({
             />
             <div className="relative flex flex-col gap-7 lg:flex-row lg:items-center lg:justify-between">
               <div className="max-w-[560px]">
-                <h2 className="font-serif text-[32px] font-semibold leading-[36px] lg:text-[36px] lg:leading-[40px]">
+                <h2 className="font-serif text-[32px] font-medium leading-[36px] lg:text-[36px] lg:leading-[40px]">
                   {title}
                 </h2>
                 {description ? (
@@ -47,7 +47,7 @@ export const CtaBanner = ({
   return (
     <section className="bg-royal py-12 lg:py-[54px]">
       <div className="container-ch flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-        <h2 className="font-serif text-[32px] font-semibold leading-[38px] !text-white lg:text-[38px] lg:leading-[44px]">
+        <h2 className="font-serif text-[32px] font-medium leading-[38px] !text-white lg:text-[38px] lg:leading-[44px]">
           {title}
         </h2>
         <HeritageLinkButton href={ctaHref} variant="gold" className="self-start sm:self-auto">

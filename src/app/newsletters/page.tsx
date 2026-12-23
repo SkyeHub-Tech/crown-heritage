@@ -35,7 +35,7 @@ const NewslettersPage = (): ReactElement => {
               href={`${ROUTES.NEWSLETTERS}/${featured.slug}`}
               className="group grid overflow-hidden rounded-card border border-lavender-border bg-white transition-colors hover:border-gold md:grid-cols-2"
             >
-              <PhotoPlaceholder label={featured.photoLabel} tone="mid" className="min-h-[240px] md:min-h-[320px]" />
+              <PhotoPlaceholder label={featured.photoLabel} src={featured.image} tone="mid" className="min-h-[240px] md:min-h-[320px]" />
               <span className="flex flex-col justify-center p-7 sm:p-10">
                 <span className="flex flex-wrap items-center gap-3">
                   <span className="rounded-full bg-gold px-3 py-1 text-[12px] font-bold leading-4 text-plum">
@@ -48,7 +48,7 @@ const NewslettersPage = (): ReactElement => {
                     {featured.date} · {featured.readTime}
                   </span>
                 </span>
-                <span className="mt-5 font-serif text-[32px] font-semibold leading-[36px] text-plum lg:text-[38px] lg:leading-[42px]">
+                <span className="mt-5 font-serif text-[32px] font-medium leading-[36px] text-plum lg:text-[38px] lg:leading-[42px]">
                   {featured.title}
                 </span>
                 <span className="mt-4 text-[16px] leading-[26px] text-charcoal">{featured.excerpt}</span>
@@ -66,7 +66,7 @@ const NewslettersPage = (): ReactElement => {
       <section className="bg-royal py-14 lg:py-[60px]">
         <div className="container-ch grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
           <div>
-            <h2 className="font-serif text-[34px] font-semibold leading-[40px] !text-white lg:text-[40px] lg:leading-[46px]">
+            <h2 className="font-serif text-[34px] font-medium leading-[40px] !text-white lg:text-[40px] lg:leading-[46px]">
               Get our newsletter by email
             </h2>
             <p className="mt-3 text-[16px] leading-[26px] text-white">

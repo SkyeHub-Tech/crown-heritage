@@ -27,7 +27,7 @@ export const ApproachBand = ({ points }: ApproachBandProps): ReactElement => {
               key={point.id}
               className="border-gold/40 p-7 [&:not(:first-child)]:border-t lg:p-8 lg:[&:not(:first-child)]:border-l lg:[&:not(:first-child)]:border-t-0"
             >
-              <span className="block font-serif text-[34px] font-semibold leading-none text-gold">
+              <span className="block font-serif text-[34px] font-medium leading-none text-gold">
                 {String(index + 1).padStart(2, "0")}
               </span>
               <h3 className="mt-4 font-sans text-[18px] font-bold leading-6 !text-white">

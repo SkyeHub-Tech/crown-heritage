@@ -128,6 +128,7 @@ export interface DayInHomeTimelineProps {
 
 export interface ApproachPillarsListProps {
   readonly pillars: readonly ApproachPillar[];
+  readonly images?: Readonly<Record<string, StaticImageData>>;
 }
 
 export interface LeadershipGridProps {

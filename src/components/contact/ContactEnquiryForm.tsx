@@ -67,7 +67,7 @@ export const ContactEnquiryForm = ({
 
   return (
     <div id="enquiry-form" className="rounded-band border border-lavender-border bg-white p-6 sm:p-8">
-      <h2 className="font-serif text-[34px] font-semibold leading-[40px]">Send us a message</h2>
+      <h2 className="font-serif text-[34px] font-medium leading-[40px]">Send us a message</h2>
 
       <p
         role="note"

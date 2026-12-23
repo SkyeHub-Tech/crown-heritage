@@ -8,7 +8,7 @@ import { PhotoPlaceholder } from "@/components/ui/PhotoPlaceholder";
 import type { PageHeroProps } from "@/types/components";
 
 const innerTitle =
-  "font-serif font-semibold text-[44px] leading-[46px] sm:text-[54px] sm:leading-[58px] lg:text-[64px] lg:leading-[68px]";
+  "font-serif font-medium text-[44px] leading-[46px] sm:text-[54px] sm:leading-[58px] lg:text-[64px] lg:leading-[68px]";
 
 /** Dark plum home hero with the photo bleeding in from the right. */
 const HomeHero = ({
@@ -78,10 +78,17 @@ export const PageHero = (props: PageHeroProps): ReactElement => {
   if (variant === "purple") {
     return (
       <section className="relative overflow-hidden bg-royal">
-        <CrownWatermark
-          stroke="rgba(255,255,255,0.1)"
-          className="pointer-events-none absolute -right-6 top-14 hidden w-[480px] sm:block lg:right-16 lg:w-[560px]"
-        />
+        {imageSrc ? (
+          <div aria-hidden="true" className="absolute inset-y-0 right-0 hidden w-1/2 lg:block">
+            <Image src={imageSrc} alt="" fill priority sizes="50vw" className="object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-r from-royal via-royal/60 to-royal/10" />
+          </div>
+        ) : (
+          <CrownWatermark
+            stroke="rgba(255,255,255,0.1)"
+            className="pointer-events-none absolute -right-6 top-14 hidden w-[480px] sm:block lg:right-16 lg:w-[560px]"
+          />
+        )}
         <div className="container-ch relative py-14 sm:py-16 lg:py-20">
           {breadcrumbs ? (
             <BreadcrumbBar items={breadcrumbs} className="[&_*]:!text-white" />

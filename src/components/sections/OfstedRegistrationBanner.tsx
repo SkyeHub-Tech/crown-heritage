@@ -24,7 +24,7 @@ export const OfstedRegistrationBanner = (): ReactElement => {
           <p className="t-eyebrow !text-royal">Our registration journey</p>
           <h2
             id="registration-heading"
-            className="mt-2 max-w-[300px] font-serif text-[28px] font-semibold leading-[32px] lg:text-[30px] lg:leading-[36px]"
+            className="mt-2 max-w-[300px] font-serif text-[28px] font-medium leading-[32px] lg:text-[30px] lg:leading-[36px]"
           >
             {BRAND.OFSTED_BADGE_TITLE}
           </h2>

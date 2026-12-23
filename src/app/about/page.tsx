@@ -1,9 +1,14 @@
 import type { ReactElement } from "react";
 import type { Metadata } from "next";
 
+import aboutEssexLandscape from "@/images/about-essex-landscape.jpg";
+import aboutStory from "@/images/about-story.jpg";
+import heroAbout from "@/images/hero-about.jpg";
+
 import { RevealSection } from "@/components/motion/RevealSection";
 import { CtaBanner } from "@/components/sections/CtaBanner";
 import { LeadershipGrid } from "@/components/sections/LeadershipGrid";
+import { PhotoPlaceholder } from "@/components/ui/PhotoPlaceholder";
 import { PageHero } from "@/components/sections/PageHero";
 import { HeritageIcon } from "@/components/ui/HeritageIcon";
 import { SectionErrorBoundary } from "@/components/ui/SectionErrorBoundary";
@@ -27,19 +32,28 @@ const AboutPage = (): ReactElement => {
       <PageHero
         title="A home where every child's story is honoured"
         description="Crowned Heritage is a new, independent provider of children's residential care in [Town or County], founded to give young people the stability, respect and ambition every child deserves."
+        imageSrc={heroAbout}
+        imageAlt="Crowned Heritage: a warm, welcoming home for young people"
         breadcrumbs={[{ label: "Home", href: ROUTES.HOME }, { label: "About" }]}
       />
 
       {/* Why we exist */}
       <section className="section-y bg-ivory">
         <div className="container-ch">
-          <RevealSection>
-            <p className="t-eyebrow">Why we exist</p>
-            <h2 className="t-h2 mt-3">The meaning behind our name</h2>
-            <p className="mt-4 max-w-[620px] text-[16px] leading-[26px] text-charcoal">
-              Too many young people in care are moved from place to place, and lose sight of their
-              own worth and story along the way. Our name is our answer to that.
-            </p>
+          <RevealSection className="grid items-center gap-8 lg:grid-cols-[1fr_1fr] lg:gap-16">
+            <div>
+              <p className="t-eyebrow">Why we exist</p>
+              <h2 className="t-h2 mt-3">The meaning behind our name</h2>
+              <p className="mt-4 max-w-[620px] text-[16px] leading-[26px] text-charcoal">
+                Too many young people in care are moved from place to place, and lose sight of their
+                own worth and story along the way. Our name is our answer to that.
+              </p>
+            </div>
+            <PhotoPlaceholder
+              label="Sunlit moment in a family-style home"
+              src={aboutStory}
+              className="h-[240px] rounded-card sm:h-[300px]"
+            />
           </RevealSection>
 
           <div className="mt-10 grid gap-6 md:grid-cols-2">
@@ -57,7 +71,7 @@ const AboutPage = (): ReactElement => {
                       className="h-7 w-7 text-gold"
                     />
                     <h3
-                      className={`mt-4 font-serif text-[32px] font-semibold leading-9 ${
+                      className={`mt-4 font-serif text-[32px] font-medium leading-9 ${
                         isHeritage ? "!text-white" : "text-plum"
                       }`}
                     >
@@ -106,7 +120,7 @@ const AboutPage = (): ReactElement => {
                 <RevealSection className="flex gap-4">
                   <HeritageIcon name="crown" className="mt-1.5 h-6 w-6 shrink-0 text-gold" />
                   <div>
-                    <h3 className="font-serif text-[28px] font-semibold leading-8">{value.title}</h3>
+                    <h3 className="font-serif text-[28px] font-medium leading-8">{value.title}</h3>
                     <p className="mt-2 text-[15px] leading-6 text-charcoal">{value.description}</p>
                     <p className="mt-2 text-[14px] leading-[22px] text-royal">
                       <strong className="font-bold">What it looks like:</strong> {value.practice}
@@ -146,11 +160,16 @@ const AboutPage = (): ReactElement => {
               never publish the home&apos;s address.
             </p>
           </RevealSection>
-          <RevealSection direction="right">
+          <RevealSection direction="right" className="space-y-6">
+            <PhotoPlaceholder
+              label="Essex countryside near our first home"
+              src={aboutEssexLandscape}
+              className="h-[220px] rounded-band sm:h-[260px]"
+            />
             <dl className="grid grid-cols-2 gap-x-8 gap-y-8 rounded-band bg-lavender p-8 sm:p-10">
               {HOME_FACTS.map((fact) => (
                 <div key={fact.label}>
-                  <dt className="font-serif text-[40px] font-semibold leading-[44px] text-royal">
+                  <dt className="font-serif text-[40px] font-medium leading-[44px] text-royal">
                     {fact.value}
                   </dt>
                   <dd className="mt-1 text-[14px] leading-5 text-charcoal">{fact.label}</dd>

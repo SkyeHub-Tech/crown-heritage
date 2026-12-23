@@ -17,7 +17,7 @@ export const DayInHomeTimeline = ({ steps }: DayInHomeTimelineProps): ReactEleme
             <li key={step.id} className="border-t-2 border-gold pt-5">
               <RevealSection delay={index * 0.05}>
                 <p className="t-eyebrow !text-gold-light">{step.timeOfDay}</p>
-                <h3 className="mt-3 font-serif text-[28px] font-semibold leading-8 !text-white">
+                <h3 className="mt-3 font-serif text-[28px] font-medium leading-8 !text-white">
                   {step.title}
                 </h3>
                 <p className="mt-3 text-[15px] leading-6 text-white">{step.summary}</p>
