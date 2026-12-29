@@ -1,6 +1,7 @@
 import type { ReactElement } from "react";
 import Image from "next/image";
 
+import { HeroParallaxLayer } from "@/components/motion/HeroParallaxLayer";
 import { CrownWatermark } from "@/components/ui/CrownWatermark";
 import { HeritageLinkButton } from "@/components/ui/HeritageLinkButton";
 import { PhotoPlaceholder } from "@/components/ui/PhotoPlaceholder";
@@ -22,23 +23,23 @@ const HomeHero = ({
   <section className="relative overflow-hidden bg-plum">
     {imageSrc ? (
       <div aria-hidden="true" className="absolute inset-0">
-        <Image
-          src={imageSrc}
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-right opacity-60 lg:opacity-100"
-        />
+        <HeroParallaxLayer mode="background" className="absolute inset-0 origin-top">
+          <Image
+            src={imageSrc}
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-right opacity-60 lg:opacity-100"
+          />
+        </HeroParallaxLayer>
         <div className="absolute inset-0 bg-gradient-to-r from-plum via-plum/90 via-45% to-plum/10 lg:from-plum lg:via-plum/85 lg:via-40% lg:to-plum/0" />
       </div>
     ) : null}
     <span className="sr-only">{imageAlt}</span>
-    <div className="container-ch relative py-16 sm:py-20 lg:py-[108px]">
+    <HeroParallaxLayer mode="content" className="container-ch relative py-16 sm:py-20 lg:py-[108px]">
       <div className="max-w-[640px]">
-        {eyebrow ? (
-          <p className="t-eyebrow !text-gold-light">{eyebrow}</p>
-        ) : null}
+        {eyebrow ? <p className="t-eyebrow !text-gold-light">{eyebrow}</p> : null}
         <h1 className="t-display mt-5 !text-white">{title}</h1>
         <p className="t-lead mt-6 max-w-[520px] text-white">{description}</p>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:gap-4">
@@ -54,7 +55,7 @@ const HomeHero = ({
           ) : null}
         </div>
       </div>
-    </div>
+    </HeroParallaxLayer>
   </section>
 );
 
@@ -77,17 +78,24 @@ export const PageHero = (props: PageHeroProps): ReactElement => {
     return (
       <section className="relative overflow-hidden bg-royal">
         {imageSrc ? (
-          <div aria-hidden="true" className="absolute inset-y-0 right-0 hidden w-1/2 lg:block">
-            <Image src={imageSrc} alt="" fill priority sizes="50vw" className="object-cover" />
+          <div aria-hidden="true" className="absolute inset-y-0 right-0 hidden w-1/2 overflow-hidden lg:block">
+            <HeroParallaxLayer mode="background" className="absolute inset-0 origin-top">
+              <Image src={imageSrc} alt="" fill priority sizes="50vw" className="object-cover" />
+            </HeroParallaxLayer>
             <div className="absolute inset-0 bg-gradient-to-r from-royal via-royal/60 to-royal/10" />
           </div>
         ) : (
-          <CrownWatermark
-            stroke="rgba(255,255,255,0.1)"
-            className="pointer-events-none absolute -right-6 top-14 hidden w-[480px] sm:block lg:right-16 lg:w-[560px]"
-          />
+          <HeroParallaxLayer
+            mode="background"
+            className="pointer-events-none absolute inset-0 origin-top"
+          >
+            <CrownWatermark
+              stroke="rgba(255,255,255,0.1)"
+              className="absolute -right-6 top-14 hidden w-[480px] sm:block lg:right-16 lg:w-[560px]"
+            />
+          </HeroParallaxLayer>
         )}
-        <div className="container-ch relative py-14 sm:py-16 lg:py-20">
+        <HeroParallaxLayer mode="content" className="container-ch relative py-14 sm:py-16 lg:py-20">
           <h1 className={`${innerTitle} max-w-[640px] !text-white`}>{title}</h1>
           <p className="t-lead mt-6 max-w-[560px] text-white">{description}</p>
           {primaryCta ? (
@@ -97,31 +105,41 @@ export const PageHero = (props: PageHeroProps): ReactElement => {
               </HeritageLinkButton>
             </div>
           ) : null}
-        </div>
+        </HeroParallaxLayer>
       </section>
     );
   }
 
   return (
-    <section className="bg-lavender">
-      <div className="container-ch py-12 sm:py-14 lg:py-[52px]">
+    <section className="relative overflow-hidden bg-lavender">
+      <HeroParallaxLayer mode="background" className="pointer-events-none absolute inset-0 origin-top">
+        <CrownWatermark
+          stroke="rgba(75,42,104,0.06)"
+          className="absolute -left-10 top-10 hidden w-[420px] sm:block lg:w-[520px]"
+        />
+      </HeroParallaxLayer>
+      <div className="container-ch relative py-12 sm:py-14 lg:py-[52px]">
         <div
           className={`grid items-center gap-10 ${
             imageAlt ? "lg:grid-cols-[1.15fr_1fr] lg:gap-16" : ""
           }`}
         >
-          <div className={imageAlt ? "" : "py-4 lg:py-10"}>
+          <HeroParallaxLayer mode="content" className={imageAlt ? "" : "py-4 lg:py-10"}>
             <h1 className={`${innerTitle} max-w-[640px]`}>{title}</h1>
             <p className="t-lead mt-6 max-w-[560px] text-charcoal">{description}</p>
-          </div>
+          </HeroParallaxLayer>
           {imageAlt ? (
-            <PhotoPlaceholder
-              label={imageAlt}
-              src={imageSrc}
-              tone="mid"
-              sizes="(min-width: 1024px) 40vw, 100vw"
-              className="h-[260px] rounded-card sm:h-[320px] lg:h-[330px]"
-            />
+            <div className="h-[260px] overflow-hidden rounded-card sm:h-[320px] lg:h-[330px]">
+              <HeroParallaxLayer mode="inline" className="-my-10 h-[calc(100%+5rem)]">
+                <PhotoPlaceholder
+                  label={imageAlt}
+                  src={imageSrc}
+                  tone="mid"
+                  sizes="(min-width: 1024px) 40vw, 100vw"
+                  className="h-full"
+                />
+              </HeroParallaxLayer>
+            </div>
           ) : null}
         </div>
       </div>

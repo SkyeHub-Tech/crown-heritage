@@ -15,13 +15,23 @@ export const BRAND = {
 export const CONTACT_PLACEHOLDERS = {
   PHONE_DISPLAY: "[Phone number]",
   PHONE_HREF: "tel:",
-  GENERAL_EMAIL: "hello@crownedheritage.co.uk",
-  SAFEGUARDING_EMAIL: "safeguarding@crownedheritage.co.uk",
-  COMPLAINTS_EMAIL: "complaints@crownedheritage.co.uk",
-  CAREERS_EMAIL: "careers@crownedheritage.co.uk",
-  PRESS_EMAIL: "[press@crownedheritage.co.uk]",
+  GENERAL_EMAIL: "info@crownedheritage.co.uk",
+  SAFEGUARDING_EMAIL: "info@crownedheritage.co.uk",
+  COMPLAINTS_EMAIL: "info@crownedheritage.co.uk",
+  CAREERS_EMAIL: "info@crownedheritage.co.uk",
+  PRESS_EMAIL: "info@crownedheritage.co.uk",
   REGISTERED_OFFICE: "[Office address, not the home]",
   COMPANY_NUMBER: "[00000000]",
+} as const;
+
+/** Hero parallax: background drifts slower than scroll, content lifts and fades. */
+export const HERO_PARALLAX = {
+  BACKGROUND_SHIFT: "22%",
+  BACKGROUND_SCALE_START: 1.04,
+  BACKGROUND_SCALE_END: 1.12,
+  CONTENT_SHIFT_PX: 60,
+  CONTENT_FADE_END: 0.35,
+  INLINE_IMAGE_SHIFT_PX: 40,
 } as const;
 
 export const TRANSITION_TIMINGS_MS = {

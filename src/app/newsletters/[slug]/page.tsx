@@ -2,8 +2,10 @@ import type { ReactElement } from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
+import { HeroParallaxLayer } from "@/components/motion/HeroParallaxLayer";
 import { NewsletterCard } from "@/components/sections/NewsletterCard";
 import { ShareButtons } from "@/components/sections/ShareButtons";
+import { CrownWatermark } from "@/components/ui/CrownWatermark";
 import { HeritageIcon } from "@/components/ui/HeritageIcon";
 import { PhotoPlaceholder } from "@/components/ui/PhotoPlaceholder";
 import { SectionErrorBoundary } from "@/components/ui/SectionErrorBoundary";
@@ -37,8 +39,14 @@ const NewsletterArticlePage = async ({ params }: NewsletterPageProps): Promise<R
   return (
     <SectionErrorBoundary>
       <article>
-        <header className="bg-lavender">
-          <div className="mx-auto w-full max-w-[880px] px-5 py-12 sm:px-8 lg:py-[52px]">
+        <header className="relative overflow-hidden bg-lavender">
+          <HeroParallaxLayer mode="background" className="pointer-events-none absolute inset-0 origin-top">
+            <CrownWatermark
+              stroke="rgba(75,42,104,0.06)"
+              className="absolute -right-10 top-8 hidden w-[420px] sm:block lg:w-[520px]"
+            />
+          </HeroParallaxLayer>
+          <HeroParallaxLayer mode="content" className="relative mx-auto w-full max-w-[880px] px-5 py-12 sm:px-8 lg:py-[52px]">
             <p className="flex flex-wrap items-center gap-3">
               <span className="rounded-full bg-white px-3 py-1 text-[12px] font-bold leading-4 text-plum">
                 {post.category}
@@ -60,16 +68,20 @@ const NewsletterArticlePage = async ({ params }: NewsletterPageProps): Promise<R
                 <span className="text-charcoal-subtle">Written by {post.author}</span>
               </p>
             </div>
-          </div>
+          </HeroParallaxLayer>
         </header>
 
         <div className="mx-auto w-full max-w-[1000px] px-5 pt-8 sm:px-8 lg:pt-10">
-          <PhotoPlaceholder
-            label={post.photoLabel.replace(/^Illustration:/, "Story illustration:")}
-            src={post.image}
-            tone="mid"
-            className="h-[240px] rounded-band sm:h-[340px] lg:h-[400px]"
-          />
+          <div className="h-[240px] overflow-hidden rounded-band sm:h-[340px] lg:h-[400px]">
+            <HeroParallaxLayer mode="inline" className="-my-10 h-[calc(100%+5rem)]">
+              <PhotoPlaceholder
+                label={post.photoLabel.replace(/^Illustration:/, "Story illustration:")}
+                src={post.image}
+                tone="mid"
+                className="h-full"
+              />
+            </HeroParallaxLayer>
+          </div>
           <p className="mt-3 text-[13px] leading-5 text-charcoal-subtle">{post.caption}</p>
         </div>
 

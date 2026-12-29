@@ -2,7 +2,9 @@
 
 import type { ReactElement } from "react";
 
+import { HeroParallaxLayer } from "@/components/motion/HeroParallaxLayer";
 import { RevealSection } from "@/components/motion/RevealSection";
+import { CrownWatermark } from "@/components/ui/CrownWatermark";
 import { HeritageIcon } from "@/components/ui/HeritageIcon";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 import { BRAND, LEGAL_NAV_ITEMS } from "@/lib/constants";
@@ -13,8 +15,17 @@ export const LegalPageTemplate = ({
 }: LegalPageTemplateProps): ReactElement => {
   return (
     <div className="bg-ivory">
-      <section className="border-b border-lavender-border bg-gradient-to-br from-royal-deep via-royal to-royal-muted py-12 text-white sm:py-16">
-        <div className="mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+      <section className="relative overflow-hidden border-b border-lavender-border bg-gradient-to-br from-royal-deep via-royal to-royal-muted py-12 text-white sm:py-16">
+        <HeroParallaxLayer
+          mode="background"
+          className="pointer-events-none absolute inset-0 origin-top"
+        >
+          <CrownWatermark
+            stroke="rgba(255,255,255,0.08)"
+            className="absolute -right-10 top-6 w-[320px] sm:w-[440px] lg:right-16 lg:w-[520px]"
+          />
+        </HeroParallaxLayer>
+        <HeroParallaxLayer mode="content" className="relative mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <div className="inline-flex items-center gap-2 rounded-full border border-gold/45 bg-white/10 px-3.5 py-1 text-xs font-bold uppercase tracking-[0.16em] text-gold-pale">
             <HeritageIcon name="scales-legal" className="h-4 w-4 text-gold-light" />
             <span>{documentData.statusLabel}</span>
@@ -31,7 +42,7 @@ export const LegalPageTemplate = ({
           <p className="mt-4 text-xs font-semibold text-gold-pale/90">
             Document status: {documentData.lastReviewedLabel}
           </p>
-        </div>
+        </HeroParallaxLayer>
       </section>
 
       <div className="mx-auto max-w-container px-4 py-12 sm:px-6 lg:px-8 lg:py-16">

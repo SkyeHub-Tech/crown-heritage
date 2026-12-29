@@ -70,6 +70,13 @@ export interface PageHeroProps {
   readonly isHomeHero?: boolean;
 }
 
+export interface HeroParallaxLayerProps {
+  readonly children: ReactNode;
+  readonly className?: string;
+  /** background: slow drift + zoom; content: lift + fade; inline: small framed-image drift */
+  readonly mode: "background" | "content" | "inline";
+}
+
 export interface SectionHeadingProps {
   readonly title: string;
   readonly eyebrow?: string;
