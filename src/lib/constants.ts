@@ -21,7 +21,7 @@ export const CONTACT_PLACEHOLDERS = {
   CAREERS_EMAIL: "info@crownedheritage.co.uk",
   PRESS_EMAIL: "info@crownedheritage.co.uk",
   REGISTERED_OFFICE: "[Office address, not the home]",
-  COMPANY_NUMBER: "[00000000]",
+  COMPANY_NUMBER: "17584112",
 } as const;
 
 /** Hero parallax: background drifts slower than scroll, content lifts and fades. */

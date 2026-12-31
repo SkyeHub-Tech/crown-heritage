@@ -1,9 +1,9 @@
 "use client";
 
 import type { ReactElement } from "react";
-import Image from "next/image";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 
+import { CrownedHeritageLogo } from "@/components/ui/CrownedHeritageLogo";
 import { BRAND, MOTION_EASE, TRANSITION_TIMINGS_SEC } from "@/lib/constants";
 import { useTransitionStore } from "@/store/transition-store";
 
@@ -44,18 +44,11 @@ export const PageTransitionOverlay = (): ReactElement | null => {
             }}
             className="flex flex-col items-center"
           >
-            <Image
-              src="/icons/crown-mark.svg"
-              alt=""
-              width={58}
-              height={44}
-              className="mb-3 drop-shadow-[0_4px_16px_rgba(201,162,39,0.45)]"
-              priority
+            <CrownedHeritageLogo
+              variant="light"
+              className="mb-3 drop-shadow-[0_4px_16px_rgba(201,162,39,0.35)]"
             />
-            <p className="font-serif text-2xl font-medium tracking-tight text-white sm:text-3xl">
-              {BRAND.NAME}
-            </p>
-            <p className="mt-1.5 text-xs font-bold uppercase tracking-[0.24em] text-gold-light">
+            <p className="mt-2 text-xs font-bold uppercase tracking-[0.24em] text-gold-light">
               {BRAND.TAGLINE}
             </p>
             <p className="mt-2 font-serif text-sm italic text-lavender/90">

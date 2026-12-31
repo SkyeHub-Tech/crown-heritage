@@ -10,13 +10,13 @@ export const LEGAL_DOCUMENTS: Readonly<Record<string, LegalDocumentData>> = {
     statusLabel: "Draft Policy — Subject to Legal & Organisational Approval",
     lastReviewedLabel: "Pre-Registration Draft [Placeholder Date]",
     summaryNotice:
-      "This Privacy Policy is a pre-registration draft prepared for the Crowned Heritage public website. Company registration numbers, ICO registration details and Data Protection Officer contact particulars remain clearly marked placeholders pending formal sign-off.",
+      "This Privacy Policy is a pre-registration draft prepared for the Crowned Heritage public website. ICO registration details and Data Protection Officer contact particulars remain clearly marked placeholders pending formal sign-off.",
     sections: [
       {
         id: "controller-details",
         heading: "1. Data Controller Information",
         paragraphs: [
-          "Crowned Heritage [Placeholder: Legal Entity Name & Companies House Number Pending Confirmation] acts as the data controller for personal information submitted through this public website.",
+          `Crowned Heritage Ltd (registered in England and Wales under company number ${CONTACT_PLACEHOLDERS.COMPANY_NUMBER}) acts as the data controller for personal information submitted through this public website.`,
           `Registered Office: ${CONTACT_PLACEHOLDERS.REGISTERED_OFFICE}. ICO Registration Reference: [Placeholder: Pending Confirmation]. General privacy queries may be directed to ${CONTACT_PLACEHOLDERS.GENERAL_EMAIL}.`,
         ],
       },

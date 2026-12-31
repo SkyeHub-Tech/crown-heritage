@@ -67,15 +67,15 @@ export const MobileMenuDrawer = (): ReactElement => {
             animate={prefersReducedMotion ? { opacity: 1 } : { x: 0 }}
             exit={prefersReducedMotion ? { opacity: 0 } : { x: "100%" }}
             transition={{ duration: 0.34, ease: MOTION_EASE }}
-            className="fixed inset-y-0 right-0 flex w-full max-w-sm flex-col bg-ivory "
+            className="fixed inset-y-0 right-0 flex w-full max-w-sm flex-col bg-white shadow-2xl"
           >
-            <div className="flex items-center justify-between border-b-2 border-gold bg-royal px-6 py-4 text-white">
-              <CrownedHeritageLogo variant="light" compact />
+            <div className="flex items-center justify-between border-b-2 border-gold bg-white px-6 py-4 text-royal">
+              <CrownedHeritageLogo variant="dark" compact />
               <button
                 type="button"
                 onClick={closeMobileMenu}
                 aria-label="Close menu"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-gold text-gold transition-colors hover:bg-white/10"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-royal/30 text-royal transition-colors hover:border-royal hover:bg-lavender"
               >
                 <X aria-hidden="true" className="h-5 w-5" />
               </button>
@@ -92,8 +92,8 @@ export const MobileMenuDrawer = (): ReactElement => {
                         aria-current={isActive ? "page" : undefined}
                         className={`group flex items-center justify-between py-4 font-serif text-[22px] font-medium transition-colors ${
                           isActive
-                            ? "text-royal"
-                            : "text-charcoal hover:text-royal"
+                            ? "text-plum"
+                            : "text-royal hover:text-plum"
                         }`}
                       >
                         <span className="relative">
@@ -126,7 +126,7 @@ export const MobileMenuDrawer = (): ReactElement => {
             </nav>
 
             <div className="border-t border-lavender-border bg-lavender px-6 py-4">
-              <p className="text-[13px] leading-5 text-charcoal">
+              <p className="text-[13px] leading-5 text-royal">
                 {BRAND.OFSTED_NOTICE}
               </p>
             </div>
